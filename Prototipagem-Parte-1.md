@@ -15,23 +15,29 @@ Para gerar valor, a plataforma contará com anúncios providos pelo AdMob. Estes
 **Entidades:** Usuário, administrador.
 
 #### Casos de uso:
-* O usuário pode se autenticar através da tela de login.
-* O usuário pode visualizar as últimas mensagens dos outros usuários através da tela principal (feed).
-* O usuário pode editar o nome de perfil, através do botão perfil, em configurações.
-* O usuário pode editar a foto de perfil,através do botão perfil, em configurações.
-* O usuário pode buscar outros usuários da plataforma, através da barra search pelo nome de usuário deste.
+* ~~O usuário pode se autenticar através da tela de login.~~
+* O usuário pode visualizar as últimas mensagens dos outros usuários através da tela principal "feed".
+* O usuário terá a opção de voltar a uma tela anterior com o botão voltar ou cancelar em qualquer tela com exceção do "feed".
+* O usuário através do menu hambúrguer no feed, pode acessar a página "meu perfil".
+* O usuário através do menu hambúrguer no feed, pode acessar a página "Quem estou seguindo".
+* O usuário através do menu hambúrguer no feed, pode acessar a página de configurações.
+* O usuário através do menu hambúrguer no feed, pode fazer o logout.
+* O usuário pode editar o nome de perfil, através do campo de texto "Editar Nome", em configurações.
+* O usuário na tela "Quem estou seguindo" pode listar todos os usuários do qual ele segue.
+* O usuário na tela "Quem estou seguindo" pode encontrar o perfil de um usuário que ele seque. 
+* O usuário na tela "Quem estou seguindo" pode ir para a tela "Buscar usuário".
+* O usuário na tela "Buscar usuário" pode buscar um usuário.
+* O usuário em um Perfil de outro usuário pode "seguir" ou "deixar de seguir" um usuário.
+* O usuário em um Perfil de outro usuário pode denunciar "seguir" um usuário.
 * O usuário pode enviar uma nova mensagem através da tela de nova mensagem. 
-* O usuário pode seguir/ deixar de seguir (adicionar à lista de mensagens a receber no feed) outros usuários. 
 * O usuário pode editar a mensagem enviada uma vez, através do menu, no botão editar.
-* O usuário pode excluir a mensagem postada em até duas horas após a postagem, através do menu, no botão excluir.
+* O usuário pode através da tela de edição de mensagem pode excluir a mensagem.
 * O usuário pode comentar as mensagens recebidas em seu feed, caso o usuário tenha permitido.
-* O usuário pode classificar as mensagens recebidas em até 5 estrelas.
+* O usuário pode classificar as mensagens na tela de comentários com o botão de "like" ou "dislike"
 * O usuário pode denunciar as mensagens de acordo com as diretrizes da plataforma.
-* O usuário pode alterar as configurações da interface através da tela de configurações.
-* O usuário pode alterar sua lista de usuários do qual ele irá receber as mensagens através da página de usuários seguidos.
 * O administrador pode excluir usuários da plataforma.
 * O administrador receberá uma mensagem solicitando análise das denúncias após 15 solicitações em cima da mesma publicação.
-* O administrador pode bloquear os usuários da plataforma temporariamente, com base nas diretrizes da mesma. 
+* O administrador pode bloquear os usuários da plataforma temporariamente, com base nas diretrizes da mesma.
 
 #### Mini Mundo
 
