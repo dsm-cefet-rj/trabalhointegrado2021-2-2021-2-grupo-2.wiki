@@ -15,29 +15,29 @@ Para gerar valor, a plataforma contará com anúncios providos pelo AdMob. Estes
 **Entidades:** Mensagem (José Paulo), Configuração (Dayvison), Feed (Nicolas), Perfil de usuário(Andressa).
 
 #### Casos de uso:
-1. Criar novo Usuário
-2. Login
-3. Buscar Usuários 
-4. Seguir Usuário
-5. Deixar de seguir usuário
-6. Criar Mensagem
-7. Editar Mensagem
-8. Excluir Mensagem
-9. Carregar Feed
-10. Ver Feed
-11. Atualizar Feed
-12. Descarregar Feed
-13. Ver detalhes Mensagem
-15. Criar Like ou Dislike
-16. Remover Like ou Dislike 
-17. Alterar Like ou Dislike 
-18. Comentar mensagem
-19. Ver Configurações
-20. Alterar Configurações
-21. Excluir Conta
-22. Denunciar mensagem
-23. Banir usuário
-24. Ignorar Denuncia 
+* ~~O usuário pode se autenticar através da tela de login.~~
+* O usuário pode visualizar as últimas mensagens dos outros usuários através da tela principal "feed".
+* O usuário terá a opção de voltar a uma tela anterior com o botão voltar ou cancelar em qualquer tela com exceção do "feed".
+* O usuário através do menu hambúrguer no feed, pode acessar a página "meu perfil".
+* O usuário através do menu hambúrguer no feed, pode acessar a página "Quem estou seguindo".
+* O usuário através do menu hambúrguer no feed, pode acessar a página de configurações.
+* O usuário através do menu hambúrguer no feed, pode fazer o logout.
+* O usuário pode editar o nome de perfil, através do campo de texto "Editar Nome", em configurações.
+* O usuário na tela "Quem estou seguindo" pode listar todos os usuários do qual ele segue.
+* O usuário na tela "Quem estou seguindo" pode encontrar o perfil de um usuário que ele seque. 
+* O usuário na tela "Quem estou seguindo" pode ir para a tela "Buscar usuário".
+* O usuário na tela "Buscar usuário" pode buscar um usuário.
+* O usuário em um Perfil de outro usuário pode "seguir" ou "deixar de seguir" um usuário.
+* O usuário em um Perfil de outro usuário pode denunciar "seguir" um usuário.
+* O usuário pode enviar uma nova mensagem através da tela de nova mensagem. 
+* O usuário pode editar a mensagem enviada uma vez, através do menu, no botão editar.
+* O usuário pode através da tela de edição de mensagem pode excluir a mensagem.
+* O usuário pode comentar as mensagens recebidas em seu feed, caso o usuário tenha permitido.
+* O usuário pode classificar as mensagens na tela de comentários com o botão de "like" ou "dislike"
+* O usuário pode denunciar as mensagens de acordo com as diretrizes da plataforma.
+* O administrador pode excluir usuários da plataforma.
+* O administrador receberá uma mensagem solicitando análise das denúncias após 15 solicitações em cima da mesma publicação.
+* O administrador pode bloquear os usuários da plataforma temporariamente, com base nas diretrizes da mesma.
 
 #### Mini Mundo
 
