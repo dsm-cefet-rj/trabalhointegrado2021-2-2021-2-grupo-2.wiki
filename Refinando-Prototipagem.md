@@ -52,3 +52,29 @@
 |Denunciar mensagem      |X      |             |
 |Banir usuário           |       |X            |
 |Ignorar Denuncia        |       |X            |
+
+# Prioridade de requisitos
+
+Criar novo Usuário
+Login
+Buscar Usuários 
+Seguir Usuário
+Deixar de seguir usuário
+Criar Mensagem
+Editar Mensagem
+Excluir Mensagem
+Carregar Feed
+Ver Feed
+Atualizar Feed
+Descarregar Feed
+Ver detalhes Mensagem
+Criar Like ou Dislike
+Remover Like ou Dislike 
+Alterar Like ou Dislike 
+Comentar mensagem
+Ver Configurações
+Alterar Configurações
+Excluir Conta
+Denunciar mensagem
+Banir usuário
+Ignorar Denuncia
