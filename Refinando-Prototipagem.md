@@ -28,7 +28,6 @@
 
 # Matriz Perfil x Funcionalidade
 
-|------------------------|-------|-------------|
 |                        |Usuário|Administrador|
 |------------------------|-------|-------------|
 |Login                   |X      |X            |
@@ -53,4 +52,3 @@
 |Denunciar mensagem      |X      |             |
 |Banir usuário           |       |X            |
 |Ignorar Denuncia        |       |X            |
-|------------------------|-------|-------------|
