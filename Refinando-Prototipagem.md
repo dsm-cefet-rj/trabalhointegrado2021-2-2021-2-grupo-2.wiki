@@ -25,3 +25,32 @@
 |Denunciar mensagem           |U            |             |U                       |               |
 |Banir usuário                |D            |             |D                       |D              |
 |Ignorar Denuncia             |U            |             |                        |               |
+
+# Matriz Perfil x Funcionalidade
+
+|------------------------|-------|-------------|
+|                        |Usuário|Administrador|
+|------------------------|-------|-------------|
+|Login                   |X      |X            |
+|Ver Configurações       |X      |X            |
+|Alterar Configurações   |X      |X            |
+|Excluir Conta           |X      |X            |
+|Criar Like ou Dislike   |X      |             |
+|Remover Like ou Dislike |X      |             |
+|Alterar Like ou Dislike |X      |             |
+|Carregar Feed           |X      |X            |
+|Ver Feed                |X      |X            |
+|Atualizar Feed          |X      |X            |
+|Descarregar Feed        |X      |X            |
+|Criar Mensagem          |X      |             |
+|Ver detalhes Mensagem   |X      |             |
+|Editar Mensagem         |X      |             |
+|Excluir Mensagem        |X      |             |
+|Buscar Usuários         |X      |             |
+|Seguir Usuário          |X      |             |
+|Deixar de seguir usuário|X      |             |
+|Comentar mensagem       |X      |             |
+|Denunciar mensagem      |X      |             |
+|Banir usuário           |       |X            |
+|Ignorar Denuncia        |       |X            |
+|------------------------|-------|-------------|
