@@ -55,26 +55,26 @@
 
 # Prioridade de requisitos
 
-Criar novo Usuário
-Login
-Buscar Usuários 
-Seguir Usuário
-Deixar de seguir usuário
-Criar Mensagem
-Editar Mensagem
-Excluir Mensagem
-Carregar Feed
-Ver Feed
-Atualizar Feed
-Descarregar Feed
-Ver detalhes Mensagem
-Criar Like ou Dislike
-Remover Like ou Dislike 
-Alterar Like ou Dislike 
-Comentar mensagem
-Ver Configurações
-Alterar Configurações
-Excluir Conta
-Denunciar mensagem
-Banir usuário
-Ignorar Denuncia
+1. Criar novo Usuário
+2. Login
+3. Buscar Usuários 
+4. Seguir Usuário
+5. Deixar de seguir usuário
+6. Criar Mensagem
+7. Editar Mensagem
+8. Excluir Mensagem
+9. Carregar Feed
+10. Ver Feed
+11. Atualizar Feed
+12. Descarregar Feed
+13. Ver detalhes Mensagem
+14. Criar Like ou Dislike
+15. Remover Like ou Dislike 
+16. Alterar Like ou Dislike 
+17. Comentar mensagem
+18. Ver Configurações
+19. Alterar Configurações
+20. Excluir Conta
+21. Denunciar mensagem
+22. Banir usuário
+23. Ignorar Denuncia
