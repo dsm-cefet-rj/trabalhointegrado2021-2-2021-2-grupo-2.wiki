@@ -45,7 +45,6 @@
 |Carregar Feed           |X      |X            |
 |Ver Feed                |X      |X            |
 |Atualizar Feed          |X      |X            |
-|Descarregar Feed        |X      |X            |
 |Criar Mensagem          |X      |X            |
 |Ver detalhes Mensagem   |X      |X            |
 |Editar Mensagem         |X      |X            |
@@ -70,17 +69,16 @@
 6. Criar Like ou Dislike
 7. Editar Mensagem
 8. Excluir Mensagem
-9. Carregar Feed
-10. Atualizar Feed
-11. Ver detalhes Mensagem
-12. Criar grupo
-13. Criar propaganda
-14. Remover Like ou Dislike 
-15. Alterar Like ou Dislike 
-16. Comentar mensagem
-17. Ver Configurações
-18. Alterar Configurações
-19. Excluir Conta
-20. Denunciar mensagem
-21. Banir usuário
-22. Ignorar Denuncia
+9. Atualizar Feed
+10. Ver detalhes Mensagem
+11. Criar grupo
+12. Criar propaganda
+13. Remover Like ou Dislike 
+14. Alterar Like ou Dislike 
+15. Comentar mensagem
+16. Ver Configurações
+17. Alterar Configurações
+18. Excluir Conta
+19. Denunciar mensagem
+20. Banir usuário
+21. Ignorar Denuncia
