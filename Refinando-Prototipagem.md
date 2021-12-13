@@ -1,29 +1,29 @@
 # Matriz CRUD
 
-|                             |Mensagem     |Feed         |Usuário ou administrador| configurações |
+|                             |Mensagem     |Grupo         |Propaganda    |   configurações usuario|
 |-----------------------------|-------------|-------------|------------------------|---------------|
-|Criar novo Usuário           |             |             |C                       |C              |
-|Login                        |             |             |R                       |               |
-|Ver Configurações            |             |             |C                       |R              |
+|Criar novo Usuário           |             |             |                        |C              |
+|Login                        |             |             |                        |R              |
+|Ver Configurações            |             |             |                        |R              |
 |Alterar Configurações        |                |             |                        |U              |
-|Excluir Conta                |                |             |D                       |D              |
+|Excluir Conta                |                |             |                        |D              |
 |Criar Like ou Dislike        |C            |             |                        |               |
 |Remover Like ou Dislike      |R            |             |                        |               |
 |Alterar Like ou Dislike      |U            |             |                        |               |
-|Carregar Feed                |R            |C            |                        |               |
-|Ver Feed                     |                |R            |                        |               |
-|Atualizar Feed               |R            |U            |                        |               |
-|Descarregar Feed             |             |D            |                        |               |
+|Carregar Feed                |R            |             |                        |               |
+|Ver Feed                     |                |             |                        |               |
+|Atualizar Feed               |R            |             |                        |               |
+|Descarregar Feed             |             |             |                        |               |
 |Criar Mensagem               |C            |             |                        |               |
 |Ver detalhes Mensagem        |R            |             |                        |               |
 |Editar Mensagem              |U            |             |                        |               |
 |Excluir Mensagem             |D            |             |                        |               |
-|Buscar Usuários              |                |             |R                       |               |
-|Seguir Usuário               |                |             |U                       |               |
-|Deixar de seguir usuário     |                |             |U                       |               |
-|Comentar mensagem            |U            |             |U                       |               |
-|Denunciar mensagem           |U            |             |U                       |               |
-|Banir usuário                |D            |             |D                       |D              |
+|Buscar Usuários              |                |             |                        |R              |
+|Seguir Usuário               |                |             |                        |U              |
+|Deixar de seguir usuário     |                |             |                        |U              |
+|Comentar mensagem            |U            |             |                        |               |
+|Denunciar mensagem           |U            |             |                        |               |
+|Banir usuário                |D            |             |                        |D              |
 |Ignorar Denuncia             |U            |             |                        |               |
 
 # Matriz Perfil x Funcionalidade
