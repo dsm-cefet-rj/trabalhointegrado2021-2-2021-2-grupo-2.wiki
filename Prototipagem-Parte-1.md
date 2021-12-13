@@ -12,7 +12,7 @@ Para gerar valor, a plataforma contará com anúncios providos pelo AdMob. Estes
 
 **Processo de Negócio Principal:** Primeiramente a pessoa realiza o seu cadastro nesta rede social, colocando o seu nome de usuário e a sua senha. Após este processo, esta pessoa é livre para personalizar a interface,assim como o próprio perfil, das mais variadas formas que o sistema permite. Ela pode começar a seguir outras pessoas para que  esta comece a receber postagens destes outros usuários e esta mesma pode começar a postar algo para que apareça aos outros usuários.
 
-**Entidades:** Mensagem (José Paulo), Configuração (Dayvison), Feed (Nicolas), Perfil de usuário(Andressa).
+**Entidades:** Mensagem (José Paulo), Configuração usuário (Dayvison), Grupo (Nicolas), Propaganda(Andressa).
 
 #### Casos de uso:
 * O usuário pode se criar uma nova conta através de criação de conta.
@@ -40,7 +40,7 @@ Para gerar valor, a plataforma contará com anúncios providos pelo AdMob. Estes
 * O usuário pode criar um grupo.
 * O usuário pode criar uma enquete dentro do grupo.
 * O usuário pode adicionar membros no grupo.
-* O moderador e o administrador pode excluir um grupo.
+* O administrador pode excluir um grupo.
 * O usuário pode criar uma mensagem no grupo.
 * O administrador pode excluir usuários da plataforma através de uma denuncia.
 * O administrador pode ignorar uma denuncia.
