@@ -7,24 +7,30 @@
 |Ver Configurações            |             |             |                        |R              |
 |Alterar Configurações        |                |             |                        |U              |
 |Excluir Conta                |                |             |                        |D              |
-|Criar Like ou Dislike        |C            |             |                        |               |
-|Remover Like ou Dislike      |R            |             |                        |               |
-|Alterar Like ou Dislike      |U            |             |                        |               |
+|Criar Like ou Dislike        |C            |             |C                       |               |
+|Remover Like ou Dislike      |R            |             |R                        |               |
+|Alterar Like ou Dislike      |U            |             |U                       |               |
 |Carregar Feed                |R            |             |                        |               |
 |Ver Feed                     |                |             |                        |               |
 |Atualizar Feed               |R            |             |                        |               |
 |Descarregar Feed             |             |             |                        |               |
-|Criar Mensagem               |C            |             |                        |               |
-|Ver detalhes Mensagem        |R            |             |                        |               |
+|Criar Mensagem               |C            |             |C                       |               |
+|Ver detalhes Mensagem        |R            |             |R                       |               |
 |Editar Mensagem              |U            |             |                        |               |
-|Excluir Mensagem             |D            |             |                        |               |
-|Buscar Usuários              |                |             |                        |R              |
+|Excluir Mensagem             |D            |             |D                       |               |
+|Buscar Usuários              |                |             |R                        |R              |
 |Seguir Usuário               |                |             |                        |U              |
 |Deixar de seguir usuário     |                |             |                        |U              |
 |Comentar mensagem            |U            |             |                        |               |
-|Denunciar mensagem           |U            |             |                        |               |
+|Denunciar mensagem           |U            |             |U                       |               |
 |Banir usuário                |D            |             |                        |D              |
 |Ignorar Denuncia             |U            |             |                        |               |
+|Criar grupo                  |             |CRUD         |                        |               |
+|Membros do Grupo             |             |CRUD         |                        |               |
+|Tema para grupo              |             |CRU          |                        |               |
+|Enquete                      |             |CRUD         |                        |               |
+|Local                        |             |             |CRU                     |               |
+|Marcar usuario/grupo         |             |             |CRU                     |               |
 
 # Matriz Perfil x Funcionalidade
 
