@@ -72,16 +72,15 @@
 8. Excluir Mensagem
 9. Carregar Feed
 10. Atualizar Feed
-11. Descarregar Feed
-12. Ver detalhes Mensagem
-13. Criar grupo
-14. Criar propaganda
-15. Remover Like ou Dislike 
-16. Alterar Like ou Dislike 
-17. Comentar mensagem
-18. Ver Configurações
-19. Alterar Configurações
-20. Excluir Conta
-21. Denunciar mensagem
-22. Banir usuário
-23. Ignorar Denuncia
+11. Ver detalhes Mensagem
+12. Criar grupo
+13. Criar propaganda
+14. Remover Like ou Dislike 
+15. Alterar Like ou Dislike 
+16. Comentar mensagem
+17. Ver Configurações
+18. Alterar Configurações
+19. Excluir Conta
+20. Denunciar mensagem
+21. Banir usuário
+22. Ignorar Denuncia
