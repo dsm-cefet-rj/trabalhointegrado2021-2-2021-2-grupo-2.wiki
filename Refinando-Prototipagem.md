@@ -26,7 +26,7 @@
 |Banir usuário                |D            |             |                        |D              |
 |Ignorar Denuncia             |U            |             |                        |               |
 |Criar grupo                  |             |CRUD         |                        |               |
-|Membros do Grupo             |             |CRUD         |                        |               |
+|Membros do Grupo             |             |RUD          |                        |               |
 |Tema para grupo              |             |CRU          |                        |               |
 |Enquete                      |             |CRUD         |                        |               |
 |Local                        |             |             |CRU                     |               |
@@ -63,20 +63,20 @@
 
 # Prioridade de requisitos
 
-1.
-2.
+1. Ver feed
+2. Criar Mensagem
 3. Buscar Usuários 
 4. Seguir Usuário
 5. Deixar de seguir usuário
-6. Criar Mensagem
+6. Criar Like ou Dislike
 7. Editar Mensagem
 8. Excluir Mensagem
 9. Carregar Feed
-10. Ver Feed
-11. Atualizar Feed
-12. Descarregar Feed
-13. Ver detalhes Mensagem
-14. Criar Like ou Dislike
+10. Atualizar Feed
+11. Descarregar Feed
+12. Ver detalhes Mensagem
+13. Criar grupo
+14. Criar propaganda
 15. Remover Like ou Dislike 
 16. Alterar Like ou Dislike 
 17. Comentar mensagem
