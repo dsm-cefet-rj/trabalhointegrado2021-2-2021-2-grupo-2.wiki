@@ -7,20 +7,20 @@
 |Ver Configurações            |             |             |                        |R              |
 |Alterar Configurações        |                |             |                        |U              |
 |Excluir Conta                |                |             |                        |D              |
-|Criar Like ou Dislike        |C            |             |C                       |               |
-|Remover Like ou Dislike      |R            |             |R                        |               |
-|Alterar Like ou Dislike      |U            |             |U                       |               |
+|Criar Like ou Dislike        |C            |C            |C                       |               |
+|Remover Like ou Dislike      |R            |R             |R                        |               |
+|Alterar Like ou Dislike      |U            |U            |U                       |               |
 |Carregar Feed                |R            |             |                        |               |
 |Ver Feed                     |R               |             |                        |               |
 |Atualizar Feed               |R            |             |                        |               |
-|Criar Mensagem               |C            |             |C                       |               |
-|Ver detalhes Mensagem        |R            |             |R                       |               |
-|Editar Mensagem              |U            |             |                        |               |
-|Excluir Mensagem             |D            |             |D                       |               |
+|Criar Mensagem               |C            |C             |C                       |               |
+|Ver detalhes Mensagem        |R            |R            |R                       |               |
+|Editar Mensagem              |U            |U            |                        |               |
+|Excluir Mensagem             |D            |D            |D                       |               |
 |Buscar Usuários              |                |             |R                        |R              |
 |Seguir Usuário               |                |             |                        |U              |
 |Deixar de seguir usuário     |                |             |                        |U              |
-|Comentar mensagem            |U            |             |                        |               |
+|Comentar mensagem            |U            |U            |                        |               |
 |Denunciar mensagem           |U            |             |U                       |               |
 |Banir usuário                |D            |             |                        |D              |
 |Ignorar Denuncia             |U            |             |                        |               |
