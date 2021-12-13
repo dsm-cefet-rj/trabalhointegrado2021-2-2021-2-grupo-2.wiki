@@ -36,6 +36,12 @@ Para gerar valor, a plataforma contará com anúncios providos pelo AdMob. Estes
 * O usuário pode denunciar as mensagens de acordo com as diretrizes da plataforma
 * O usuário pode editar o nome de perfil, através do campo de texto "Editar Nome", em configurações.
 * O usuário através do menu hambúrguer no feed, pode acessar a página "meu perfil".
+* O usuário pode criar uma propaganda.
+* O usuário pode criar um grupo.
+* O usuário pode criar uma enquete dentro do grupo.
+* O usuário pode adicionar membros no grupo.
+* O moderador e o administrador pode excluir um grupo.
+* O usuário pode criar uma mensagem no grupo.
 * O administrador pode excluir usuários da plataforma através de uma denuncia.
 * O administrador pode ignorar uma denuncia.
 * O administrador receberá uma mensagem solicitando análise das denúncias após 15 solicitações em cima da mesma publicação.
