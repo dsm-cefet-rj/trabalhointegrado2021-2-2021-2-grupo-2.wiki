@@ -34,35 +34,37 @@
 
 # Matriz Perfil x Funcionalidade
 
-|                        |Usuário|Administrador|
-|------------------------|-------|-------------|
-|Login                   |X      |X            |
-|Ver Configurações       |X      |X            |
-|Alterar Configurações   |X      |X            |
-|Excluir Conta           |X      |X            |
-|Criar Like ou Dislike   |X      |             |
-|Remover Like ou Dislike |X      |             |
-|Alterar Like ou Dislike |X      |             |
-|Carregar Feed           |X      |X            |
-|Ver Feed                |X      |X            |
-|Atualizar Feed          |X      |X            |
-|Descarregar Feed        |X      |X            |
-|Criar Mensagem          |X      |             |
-|Ver detalhes Mensagem   |X      |             |
-|Editar Mensagem         |X      |             |
-|Excluir Mensagem        |X      |             |
-|Buscar Usuários         |X      |             |
-|Seguir Usuário          |X      |             |
-|Deixar de seguir usuário|X      |             |
-|Comentar mensagem       |X      |             |
-|Denunciar mensagem      |X      |             |
-|Banir usuário           |       |X            |
-|Ignorar Denuncia        |       |X            |
+|                        |Usuário|Moderador    |Administrador|
+|------------------------|-------|-------------|-------------|
+|Login                   |X      |X            |X            | 
+|Ver Configurações       |X      |X            |X            |
+|Alterar Configurações   |X      |X            |X            |
+|Excluir Conta           |X      |X            |X            |
+|Criar Like ou Dislike   |X      |             |X            |
+|Remover Like ou Dislike |X      |             |X            |
+|Alterar Like ou Dislike |X      |             |X            |
+|Carregar Feed           |X      |X            |X            |
+|Ver Feed                |X      |X            |X            |
+|Atualizar Feed          |X      |X            |X            |
+|Descarregar Feed        |X      |X            |X            |
+|Criar Mensagem          |X      |             |X            |
+|Ver detalhes Mensagem   |X      |             |X            |
+|Editar Mensagem         |X      |             |X            |
+|Excluir Mensagem        |X      |             |X            |
+|Buscar Usuários         |X      |             |X            |
+|Seguir Usuário          |X      |             |X            |
+|Deixar de seguir usuário|X      |             |X            |
+|Comentar mensagem       |X      |             |X            |
+|Denunciar mensagem      |X      |             |X            |
+|Banir usuário           |       |X            |X            |
+|Ignorar Denuncia        |       |X            |X            |
+|Criar grupo             |X      |X            |X            | 
+|Excluir Grupo           |       |X            |X            |
 
 # Prioridade de requisitos
 
-1. Criar novo Usuário
-2. Login
+1.
+2.
 3. Buscar Usuários 
 4. Seguir Usuário
 5. Deixar de seguir usuário
