@@ -11,9 +11,8 @@
 |Remover Like ou Dislike      |R            |             |R                        |               |
 |Alterar Like ou Dislike      |U            |             |U                       |               |
 |Carregar Feed                |R            |             |                        |               |
-|Ver Feed                     |                |             |                        |               |
+|Ver Feed                     |R               |             |                        |               |
 |Atualizar Feed               |R            |             |                        |               |
-|Descarregar Feed             |             |             |                        |               |
 |Criar Mensagem               |C            |             |C                       |               |
 |Ver detalhes Mensagem        |R            |             |R                       |               |
 |Editar Mensagem              |U            |             |                        |               |
