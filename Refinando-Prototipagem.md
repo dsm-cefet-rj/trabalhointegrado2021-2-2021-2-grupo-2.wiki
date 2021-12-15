@@ -63,7 +63,7 @@
 
 # Prioridade de requisitos
 
-1. Ver feed
+1. feed
 2. Criar Mensagem
 3. Buscar Usuários 
 4. Seguir Usuário
@@ -71,10 +71,10 @@
 6. Criar Like ou Dislike
 7. Editar Mensagem
 8. Excluir Mensagem
-9. Atualizar Feed
-10. Ver detalhes Mensagem
-11. Criar grupo
-12. Criar propaganda
+9. Criar grupo
+10. Criar propaganda
+11. Atualizar Feed
+12. Ver detalhes Mensagem
 13. Remover Like ou Dislike 
 14. Alterar Like ou Dislike 
 15. Comentar mensagem
