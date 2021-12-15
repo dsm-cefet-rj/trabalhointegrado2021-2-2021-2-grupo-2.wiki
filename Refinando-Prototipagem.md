@@ -57,7 +57,9 @@
 |Banir usuário           |       |X            |
 |Ignorar Denuncia        |       |X            |
 |Criar grupo             |X      |X            |
-|Excluir Grupo           |       |X            |
+|Adicionar membro ao grupo |x    |             |
+|Excluir Grupo           |x      |X            |
+|criar propaganda        |x      |             |
 
 # Prioridade de requisitos
 
