@@ -57,7 +57,7 @@
 |Banir usuário           |       |X            |
 |Ignorar Denuncia        |       |X            |
 |Criar grupo             |X      |X            |
-|Adicionar membro ao grupo |x    |             |
+|Adicionar membro ao grupo |x    |x            |
 |Excluir Grupo           |x      |X            |
 |criar propaganda        |x      |x            |
 
