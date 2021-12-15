@@ -59,7 +59,7 @@
 |Criar grupo             |X      |X            |
 |Adicionar membro ao grupo |x    |             |
 |Excluir Grupo           |x      |X            |
-|criar propaganda        |x      |             |
+|criar propaganda        |x      |x            |
 
 # Prioridade de requisitos
 
