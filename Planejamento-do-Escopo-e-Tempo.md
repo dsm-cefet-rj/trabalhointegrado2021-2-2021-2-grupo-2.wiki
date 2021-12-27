@@ -1,9 +1,9 @@
 #WPS (EAP)
 
 
-![WPS](https://imagensbrasil.org/image/IpFWb "teste")
+[WPS](https://imagensbrasil.org/image/IpFWb)
 
 
 #Cronograma
 
-![Cronograma](https://ibb.co/frSBS1g)
+[Cronograma](https://ibb.co/frSBS1g)
