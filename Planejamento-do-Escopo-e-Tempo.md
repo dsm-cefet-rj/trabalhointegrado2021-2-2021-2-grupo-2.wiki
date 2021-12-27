@@ -6,6 +6,6 @@ EAP
 
 Cronograma
 
-[Cronograma](https://ibb.co/frSBS1g)
+[Cronograma datas](https://ibb.co/frSBS1g)
 
 [Gráfico](https://imagensbrasil.org/image/IpoTL)
