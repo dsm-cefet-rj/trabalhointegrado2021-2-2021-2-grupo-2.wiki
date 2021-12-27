@@ -1,4 +1,4 @@
-(EAP)
+EAP
 
 
 [WPS](https://imagensbrasil.org/image/IpFWb)
